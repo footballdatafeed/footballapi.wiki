@@ -5,14 +5,11 @@ https://api.footballdatafeed.com/data/leagues.json
 > 
 [
  {
-  id: "2",
   country: "England",
-  league: "Championship"
+  id: "2"
  },
  {
-  id: "4",
-  country: "Germany",
-  league: "2. Bundesliga"
+  country: "Argentina",
+  id: "12",
  }
 ]
-
