@@ -1,16 +1,18 @@
 Football API / Injuries and Suspensions 
 
 List of countries tracked on our serivce is available here:
-https://api.footballdatafeed.com/data/countries.json
+https://api.footballdatafeed.com/data/leagues.json
 > 
 [
  {
+  id: "2",
   country: "England",
-  id: "2"
+  league: "Championship"
  },
  {
-  country: "Argentina",
-  id: "12",
+  id: "4",
+  country: "Germany",
+  league: "2. Bundesliga"
  }
 ]
 
