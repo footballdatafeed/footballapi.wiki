@@ -1,6 +1,6 @@
 Football API / Injuries and Suspensions 
 
-List of leagues tracked on our serivce is available here:
+List of leagues tracked on our service is available here:
 https://api.footballdatafeed.com/data/countries.json
 > 
 [
