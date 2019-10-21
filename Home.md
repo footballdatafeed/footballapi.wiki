@@ -10,3 +10,4 @@ Right now there are available following feeds that you can use completely free:
 
 [4. Injuries and Suspensions](https://github.com/footballdatafeed/footballapi/wiki/4.-Football-API-Injuries-and-Suspension-Updates)
 
+For more details send us an email at info[at]footballdatafeed.com.
