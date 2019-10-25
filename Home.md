@@ -10,4 +10,10 @@ Right now there are available following feeds that you can use to see example of
 
 [4. Injuries and Suspensions](https://github.com/footballdatafeed/footballapi/wiki/4.-Football-API-Injuries-and-Suspension-Updates)
 
+[5. Football API Lineups](https://github.com/footballdatafeed/footballapi/wiki/5.-Football-API-Lineups)
+
+[6. Football API Predicted Lineups](https://github.com/footballdatafeed/footballapi/wiki/6.-Football-API-Predicted-Lineups)
+
+[7. Football API Upcoming Soccer Match Squads](https://github.com/footballdatafeed/footballapi/wiki/7.-Football-API-Upcoming-Soccer-Match-Squads)
+
 For more details send us an email at info[at]footballdatafeed.com.
