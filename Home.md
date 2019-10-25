@@ -1,6 +1,6 @@
 Welcome to footballdatafeed.com football API with recent updates on injuries and suspensions.
 
-Right now there are available following feeds that you can use completely free:
+Right now there are available following feeds that you can use to see data we provide:
 
 [1. Countries](https://github.com/footballdatafeed/footballapi/wiki/1.-Footaball-API-Countries)
 
