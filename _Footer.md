@@ -1,3 +1,3 @@
-Send us an email at info[at]footbaldatafeed.com to order API.
+Send us an email at manager[at]footballdatafeed.com to order API.
 
 Visit our website [https://footballdatafeed.com](https://footballdatafeed.com)
