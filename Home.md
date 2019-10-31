@@ -16,4 +16,8 @@ Right now there are available following feeds that you can use to see example of
 
 [7. Football API Upcoming Soccer Match Squads](https://github.com/footballdatafeed/footballapi/wiki/7.-Football-API-Upcoming-Soccer-Match-Squads)
 
+Available Widgets:
+
+[1. Injuries and Suspension Widget](https://github.com/footballdatafeed/footballapi/wiki/Injuries-and-Suspension-Widget)
+
 For more details send us an email at info[at]footballdatafeed.com.
